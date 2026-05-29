@@ -1,0 +1,8 @@
+{
+  "name": "TransMilenio PathPulse",
+  "description": "Advanced route optimizer for Bogotá's TransMilenio system using Dijkstra and A* algorithms with real-time graph visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
